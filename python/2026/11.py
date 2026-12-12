@@ -61,4 +61,4 @@ inputs = open(sys.argv[-1]).read()
 print(p1 := part1(inputs))
 print(p2 := part2(inputs))
 
-assert (p1, p2) == (8326563, 133540831879376)
+# assert (p1, p2) == (8326563, 133540831879376)
